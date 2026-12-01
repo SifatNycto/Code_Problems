@@ -75,9 +75,11 @@ Sorting header ->
 ```cpp
 // Sorting
 sort(a.begin(), a.end());
+sort(a, a + n);
 
 // Descending:
 sort(a.rbegin(), a.rend());
+sort(a, a + n, greater<int>());
 
 // min/max
 min(a,b);
@@ -122,6 +124,20 @@ sort(a.begin(), a.end());
 Descending order
 ```cpp
 sort(a.rbegin(), a.rend());
+```
+
+
+---
+
+### Iteration 
+```cpp
+for (string::iterator i = s.begin(); i < s.end(); i++)
+        cout << *i << " ";
+```
+or,
+```cpp
+for (auto i = s.begin(); i < s.end(); i++)
+        cout << *i << " ";
 ```
 
 ---
@@ -201,3 +217,59 @@ for (char c : items)
 
 
 
+
+
+
+
+
+
+
+
+---
+
+
+### Rule 1: Plus (`+`) vs. Minus (`-`)
+
+* **Character to Number (Index):** **SUBTRACT (`-`)**
+  * *Why?* You want to "strip away" the base ASCII value to get a clean 0-based index or numerical value.
+  * *Example:* `s[i] - 'a'` converts a letter character into an index from 0 to 25.
+* **Number (Index) to Character:** **ADD (`+`)**
+  * *Why?* You want to "shift" a plain number up into the valid ASCII character range.
+  * *Example:* `i + 'a'` converts an index 0–25 back into a letter character.
+
+---
+
+### Rule 2: `'0'` vs. `'a'` vs. `'A'`
+
+* Use **`'0'`** when working with digits (`'0'` through `'9'`).
+* Use **`'a'`** when working with lowercase letters (`'a'` through `'z'`).
+* Use **`'A'`** when working with uppercase letters (`'A'` through `'Z'`).
+
+---
+
+### Quick Reference Table
+
+| Goal | Operation | Example | Explanation |
+| :--- | :--- | :--- | :--- |
+| **Char Digit to Int** (`'5'` -> `5`) | `c - '0'` | `'5' - '0'` | `53 - 48 = 5` |
+| **Int to Char Digit** (`5` -> `'5'`) | `num + '0'` | `5 + '0'` | `5 + 48 = 53` (prints `'5'`) |
+| **Char Letter to Index** (`'c'` -> `2`) | `c - 'a'` | `'c' - 'a'` | `99 - 97 = 2` |
+| **Index to Char Letter** (`2` -> `'c'`) | `i + 'a'` | `2 + 'a'` | `2 + 97 = 99` (prints `'c'`) |
+
+
+
+
+---
+
+
+
+## Sum by Recusion 
+
+```cpp
+long long summation(long long arr[], int n)
+{
+    if (n == 0) return 0;
+
+    return arr[n - 1] + summation(arr, n-1);
+}
+```
