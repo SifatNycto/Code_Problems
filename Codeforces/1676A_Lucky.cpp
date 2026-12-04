@@ -25,10 +25,8 @@ int main()
                 r += s[i] - '0';
         }
 
-        if (l == r)
-            cout << "YES\n";
-        else
-            cout << "NO\n";
+        if (l == r) cout << "YES\n";
+        else cout << "NO\n";
     }
 
     return 0;
