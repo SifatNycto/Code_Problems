@@ -273,3 +273,44 @@ long long summation(long long arr[], int n)
     return arr[n - 1] + summation(arr, n-1);
 }
 ```
+
+
+
+
+
+---
+---
+---
+
+```text
+some
+```
+
+```cpp
+while (t--)
+    {
+        int n, m;
+        cin >> n >> m;
+
+        vector<string> s(n);
+        for (int i = 0; i < n; i++)
+            cin >> s[i];
+        
+        int result = INT_MAX;
+        for (int i = 0; i < n; i++)
+        {
+            for (int j = i+1; j < n; j++)
+            {
+                int costs = 0;
+                for (int k = 0; k < m; k++)
+                {
+                    costs += abs(s[i][k] - s[j][k]);
+                }
+
+                result = min(result, costs);
+            }
+        }
+
+        cout << result << "\n";
+    }
+```
