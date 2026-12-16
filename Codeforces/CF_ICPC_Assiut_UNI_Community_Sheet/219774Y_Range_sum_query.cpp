@@ -12,7 +12,7 @@ int main()
     vector<long long> pref(n+1, 0);
     for (int i = 1; i <= n; i++)
     {
-        int x;
+        long long x;
         cin >> x;
         pref[i] = pref[i - 1] + x;
     }
