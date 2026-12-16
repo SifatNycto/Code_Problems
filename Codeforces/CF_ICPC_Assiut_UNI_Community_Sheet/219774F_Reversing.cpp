@@ -6,28 +6,53 @@ int main()
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    int N;
-    cin >> N;
+    int n;
+    cin >> n;
 
-    int A[N];
-    for (int i = 0; i < N; i++)
-        cin >> A[i];
+    vector<int> v(n);
+    for (int i = 0; i < n; i++)
+        cin >> v[i];
     
-    int i = 0;
-    int j = N-1;
-    while (!(i >= j))
+    int l = 0;
+    int r = (int)v.size() - 1;
+
+    while (l < r)
     {
-        int temp = A[i];
-        A[i] = A[j];
-        A[j] = temp;
-        i++;
-        j--;
+        // or using swap();
+        int temp = v[l];
+        v[l] = v[r];
+        v[r] = temp;
+
+        l++;
+        r--;
     }
 
-    for (int x : A)
+    for (auto x : v)
         cout << x << " ";
 
     cout << "\n";
 
     return 0;
 }
+
+// int main()
+// {
+//     ios::sync_with_stdio(false);
+//     cin.tie(nullptr);
+
+//     int n;
+//     cin >> n;
+
+//     vector<int> a(n);
+//     for (int i = 0; i < n; i++)
+//         cin >> a[i];
+    
+//     reverse(a.begin(), a.end());
+
+//     for (auto x : a)
+//         cout << x << " ";
+
+//     cout << "\n";
+
+//     return 0;
+// }
