@@ -81,6 +81,8 @@ sort(a, a + n);
 sort(a.rbegin(), a.rend());
 sort(a, a + n, greater<int>());
 
+// complexity of sort() is NlogN
+
 // min/max
 min(a,b);
 max(a,b);
