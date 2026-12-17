@@ -12,11 +12,30 @@ int main()
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    // Solution here
+    // Code here
 
     return 0;
 }
 ```
+
+```cpp
+#include <bits/stdc++.h>
+#define ll long long int
+#define all(x) x.begin(), x.end()
+#define nl '\n'
+#define fastIO() ios_base::sync_with_stdio(0),cin.tie(0),cout.tie(0)
+using namespace std;
+
+int main()
+{
+    fastIO();
+
+    // Code here
+
+    return 0;
+}
+```
+
 ---
 
 ## Test cases handling
@@ -314,5 +333,53 @@ while (t--)
         }
 
         cout << result << "\n";
+    }
+```
+
+
+
+
+
+
+
+
+---
+
+```cpp
+for (char c = 'a'; c <= 'z'; c++) {
+        int count = freq[c - 'a'];
+        if (count > 0) {
+            cout << c << " : " << count << "\n";
+        }
+```
+---
+```cpp
+for (int i = 0; i < (int)freq.size(); i++) {
+    if (freq[i] > 0) {
+        char ch = 'a' + i;
+        cout << ch << " : " << freq[i] << "\n";
+    }
+}
+```
+
+
+--- 
+
+## Prefix Sum
+
+```cpp
+vector<long long> pref(n+1, 0);
+    for (int i = 1; i <= n; i++)
+    {
+        int x;
+        cin >> x;
+        pref[i] = pref[i - 1] + x;
+    }
+
+    while (q--)
+    {
+        int l, r;
+        cin >> l >> r;
+        cout << pref[r] - pref[l - 1] << "\n";
     }
 ```
