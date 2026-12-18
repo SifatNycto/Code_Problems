@@ -38,6 +38,50 @@ int main()
 
 ---
 
+### Master Template for CP
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+
+// Type aliases
+using ll = long long;
+using ull = unsigned long long;
+using ld = long double;
+using pii = pair<int, int>;
+using pll = pair<ll, ll>;
+
+// Shorthand macros
+#define all(x) (x).begin(), (x).end()
+#define rall(x) (x).rbegin(), (x).rend()
+#define sz(x) (int)(x).size()
+#define pb push_back
+
+// Useful constants
+constexpr ll INF = 1e18;
+constexpr int MOD = 1e9 + 7; // or 998244353
+constexpr char nl = '\n';
+
+void solve() {
+    // Write your solution for a single test case here
+    
+}
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int t = 1;
+    cin >> t; // Comment this line out for single-test-case problems
+    while (t--) {
+        solve();
+    }
+
+    return 0;
+}
+```
+
+---
+
 ## Test cases handling
 ```cpp
 int t;
