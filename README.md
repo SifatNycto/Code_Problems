@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Competitive Programming Solutions</b><br>
-  A collection of my accepted Codeforces solutions and problem-solving journey.
+  A collection of my accepted problems solutions accross different Judging Platforms including Codeforces and my problem-solving journey.
 </p>
 
 ---
@@ -22,6 +22,7 @@ The goal of this repository is to document my progress in competitive programmin
 ---
 
 ## Personal CP Cheatsheet Documentation
+Here is some personal CP shortcuts, tamplates, syntax thingys
 
 [🔗 CP_Cheatsheet](https://github.com/SifatNycto/Code_Problems/blob/main/CP_Cheatsheet.md)
 
@@ -72,3 +73,4 @@ Code_Problems/
 ├── random.cpp
 │
 └── README.md
+```
