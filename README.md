@@ -60,6 +60,11 @@ Code_Problems/
 │   ├── Alayna_and_String.cpp
 │   └── ...
 │
+├── VirtualJudge/
+│   ├── A_Opposite_Attract.cpp
+│   ├── B_Movie_Snacks.cpp
+│   └── ...
+│
 ├── .gitignore
 │
 ├── CP_Cheatsheet.md
